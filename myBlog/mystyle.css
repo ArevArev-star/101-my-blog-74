@@ -1,0 +1,48 @@
+/*selector*/
+body{
+font-family: arial;
+}
+header{
+    background-color: black;
+    color: white;
+}
+a{
+    color: white;
+}
+img{
+    max-width: 100%;
+}
+.navigation{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+.lg-text{
+    font-size: 28px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.sm-text{
+    font-size: 14px;
+    color:grey;
+    text-align:center;
+
+}
+.item img {
+    width: 35%;
+    object-fit:fill;
+    border-radius: 8px;
+}
+
+.item h2 {
+    color: #6C4AB6;
+    font-size: 20px;
+}
+
+.item p {
+    font-size: 14px;
+    color: #333344;
+}
