@@ -46,3 +46,32 @@ img{
     font-size: 14px;
     color: #333344;
 }
+.form-container {
+    background-color: lightgray;
+    padding: 20px;
+    margin: 50px;
+}
+
+.input-container {
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 20px;
+}
+
+.input-container label {
+    width: 15%;
+}
+.btn-send{
+    padding: 10px;
+    border-radius: 5px;
+    background-color: black;
+    color: white;
+    border:none;
+}
+.input-container input,
+.input-container textarea{
+    width: 90%;
+    border:none;
+    padding:10px;
+    border-radius: 8px;
+}
